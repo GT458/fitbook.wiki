@@ -11,20 +11,20 @@ Fitbook is a clone of the popular social media website Facebook, but with an emp
 * Demo Login
 
 ## 3. Profiles (2 days)
-*Users will have a profile that includes a picture, name, bio, school, city, birthday, and gender
-*Users will be able to update these properties 
+* Users will have a profile that includes a picture, name, bio, school, city, birthday, and gender
+* Users will be able to update these properties 
 
 ## 4. Friending (1 day)
-*Users will be able to send friend requests as well as accepting them
+* Users will be able to send friend requests as well as accepting them
 
 ## 5. Commenting/Posting on Friend Walls (2 days)
-*Users can comment on posts
-*Users can post to the walls of their friends
+* Users can comment on posts
+* Users can post to the walls of their friends
 
 ## 6. Newsfeed (2 days)
-*Users can view a feed of posts from their friends on the main page
+* Users can view a feed of posts from their friends on the main page
 
 ## 7. Search (1 day)
-*Users can search for other users
+* Users can search for other users
 
 ## 8. Production README (.5 days)
