@@ -1,5 +1,5 @@
 # Database Schema
-## Users
+## users
 | column name  |data type |details|  
 |---|---|---|
 |  id |  integer |  not null, primary key |
@@ -15,7 +15,10 @@
 |   bio|text   |   |
 |   created_at|datetime   |not null   |
 |   updated_at|datetime   |  not null |
-## Status
+* index on `email, unique: true`
+* index on `session_token, unique: true`
+
+## posts
 | column name  |data type |details|  
 |---|---|---|
 |  id | integer  | not null, primary key  |
@@ -23,7 +26,9 @@
 |   author_id|  integer | not null, indexed, foreign key  |
 |   created_at|datetime   |not null   |
 |   updated_at|datetime   |  not null |
-## Comments
+* index on `author_id`
+
+## comments
 | column name  |data type |details|  
 |---|---|---|
 | id  |  integer | not null, primary key  |
@@ -32,7 +37,10 @@
 |   status_id|integer   | not null, indexed, foreign key  |
 |   created_at|datetime   |not null   |
 |   updated_at|datetime   |  not null |
-## Likes
+* index on `author_id`
+* index on `status_id`
+
+## likes
 | column name  |data type |details|  
 |---|---|---|
 |  id |integer   |   not null, primary key|
@@ -41,7 +49,11 @@
 |   comment_id|  integer |  not null, indexed, foreign key |
 |   created_at|datetime   |not null   |
 |   updated_at|datetime   |  not null |
-## Friends
+* index on `user_id`
+* index on `post_id`
+* index on `comment_id`
+
+## friends
 | column name  |data type |details|  
 |---|---|---|
 |  id |integer   | not null, primary key  |
@@ -49,3 +61,16 @@
 |   user_id2|  integer |  not null, indexed, foreign key |
 |   created_at|datetime   |not null   |
 |   updated_at|datetime   |  not null |
+* index on `user_id1`
+* index on `user_id2`
+
+## friend_requests
+| column name  |data type |details|  
+|---|---|---|
+|  id |integer   | not null, primary key  |
+|   user_id1| integer  |  not null, indexed, foreign key |
+|   user_id2|  integer |  not null, indexed, foreign key |
+|   created_at|datetime   |not null   |
+|   updated_at|datetime   |  not null |
+* index on `user_id1`
+* index on `user_id2`
