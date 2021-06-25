@@ -18,7 +18,7 @@
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
-## posts
+## `posts`
 | column name  |data type |details|  
 |---|---|---|
 |  id | integer  | not null, primary key  |
@@ -28,7 +28,7 @@
 |   updated_at|datetime   |  not null |
 * index on `author_id`
 
-## comments
+## `comments`
 | column name  |data type |details|  
 |---|---|---|
 | id  |  integer | not null, primary key  |
@@ -40,7 +40,7 @@
 * index on `author_id`
 * index on `status_id`
 
-## likes
+## `likes`
 | column name  |data type |details|  
 |---|---|---|
 |  id |integer   |   not null, primary key|
@@ -53,7 +53,7 @@
 * index on `post_id`
 * index on `comment_id`
 
-## friends
+## `friends`
 | column name  |data type |details|  
 |---|---|---|
 |  id |integer   | not null, primary key  |
@@ -64,7 +64,7 @@
 * index on `user_id1`
 * index on `user_id2`
 
-## friend_requests
+## `friend_requests`
 | column name  |data type |details|  
 |---|---|---|
 |  id |integer   | not null, primary key  |
