@@ -10,7 +10,7 @@ Fitbook is a clone of the popular social media website Facebook, but with an emp
 * Users will be able to sign up/out/in 
 * Demo Login
 
-## 3. Profiles (2 day)
+## 3. Profiles (2 days)
 *Users will have a profile that includes a picture, name, bio, school, city, birthday, and gender
 *Users will be able to update these properties 
 
