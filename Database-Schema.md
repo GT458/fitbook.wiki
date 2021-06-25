@@ -2,13 +2,13 @@
 ## Users
 | column name  |data type |details|  
 |---|---|---|
-|  id |  integer |   |
-|  email |   string|   |
-|   name|   string|   |
-|   password_digest| string   |   |
-|   session_token|   string|   |
-|   birthday|   string|   |
-|   gender|   string|   |
+|  id |  integer |  not null, primary key |
+|  email |   string|  not null, indexed, unique |
+|   name|   string| not null  |
+|   password_digest| string   |  not null |
+|   session_token|   string| not null, unique, indexed  |
+|   birthday|   string| not null  |
+|   gender|   string|  not null |
 |   school|   string|   |
 |   city|   string|   |
 |   work|   string|   |
@@ -16,27 +16,27 @@
 ## Status
 | column name  |data type |details|  
 |---|---|---|
-|  id | integer  |   |
+|  id | integer  | not null, primary key  |
 |   body|   text|   |
-|   author_id|  integer |   |
+|   author_id|  integer | not null, indexed, foreign key  |
 
 ## Comments
 | column name  |data type |details|  
 |---|---|---|
-| id  |  integer |   |
+| id  |  integer | not null, primary key  |
 |   body|   text|   |
-|   author_id|  integer |   |
-|   status_id|integer   |   |
+|   author_id|  integer |  not null, indexed, foreign key |
+|   status_id|integer   | not null, indexed, foreign key  |
 ## Likes
 | column name  |data type |details|  
 |---|---|---|
-|  id |integer   |   |
-|   user_id| integer  |   |
-|   post_id|  integer |   |
-|   comment_id|  integer |   |
+|  id |integer   |   not null, primary key|
+|   user_id| integer  | not null, indexed, foreign key  |
+|   post_id|  integer |  not null, indexed, foreign key |
+|   comment_id|  integer |  not null, indexed, foreign key |
 ## Friends
 | column name  |data type |details|  
 |---|---|---|
-|  id |integer   |   |
-|   user_id1| integer  |   |
-|   user_id2|  integer |   |
+|  id |integer   | not null, primary key  |
+|   user_id1| integer  |  not null, indexed, foreign key |
+|   user_id2|  integer |  not null, indexed, foreign key |
