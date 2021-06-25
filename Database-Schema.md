@@ -17,14 +17,14 @@
 | column name  |data type |details|  
 |---|---|---|
 |  id | integer  | not null, primary key  |
-|   body|   text|   |
+|   body|   text| not null  |
 |   author_id|  integer | not null, indexed, foreign key  |
 
 ## Comments
 | column name  |data type |details|  
 |---|---|---|
 | id  |  integer | not null, primary key  |
-|   body|   text|   |
+|   body|   text|  not null |
 |   author_id|  integer |  not null, indexed, foreign key |
 |   status_id|integer   | not null, indexed, foreign key  |
 ## Likes
