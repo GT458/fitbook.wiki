@@ -3,19 +3,23 @@
 ***
 Fitbook is a clone of the popular social media website Facebook, but with an emphasis on fitness. Users can create statuses and interact with other users by commenting and liking their posts as well. Users can also check-in when they're working out, and keep up a streak that tallies how many days they have been working out in a row, encouraging users to engage in regular exercise. 
 
-## 1. User Account Creation
+## 1. Hosting On Heroku (0.5 days)
 
 
-## 2. User Create Posts
+## 2. User Account Creation, Sign In, Sign Out, Demo Login (1 day)
+* Users will be able to sign up/out/in 
+* Demo Login
 
+## 3. Profiles (2 day)
+*Users will have a profile that includes a picture, name, bio, school, city, birthday, and gender
+*Users will be able to update these properties 
 
-## 3. User Comment and Like on Posts
+## 4. Friending (1 day)
+*Users will be able to send friend requests as well as accepting them
 
+## 5. Commenting/Posting on Friend Walls (2 days)
+*Users can comment on posts
+*Users can post to the walls of their friends
 
-## 4. User Friending
-
-
-## 5. News Feed
-
-
-## 6. User Check-in Exercise Status
+## 6. Newsfeed
+*Users can view a feed of posts from their friends on the main page
