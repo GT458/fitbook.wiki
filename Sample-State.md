@@ -38,6 +38,46 @@
          },
          ...
     }
+    posts: {
+      1: {
+        id: 1,
+        body: "Where's my shield?",
+        authorId: 2,
+      },
+      2: {
+        id: 2,
+        body: "Just destroyed Megatron LOL",
+        authorId: 3
+      }
+    },
+    comments: {
+      1: {
+        id: 1,
+        body: "I hid it somewhere - TS",
+        postId: 1,
+        commentAuthorId: 7
+      },
+      2: {
+        id: 2,
+        body: "decepticons r trash",
+        postId: 3,
+        commentAuthorId: 5
+      }
+    },
+    likes: {
+      1: {
+        id: 1,
+        authorId: 1,
+        type: "post",
+        entityId: 1
+      },
+      2: {
+        id: 2,
+        authorId: 1,
+        type: "comment",
+        entityId: 1
+      }
+    },
   }
 }
  ```
