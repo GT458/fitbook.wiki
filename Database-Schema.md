@@ -45,13 +45,13 @@
 |---|---|---|
 |  id |integer   |   not null, primary key|
 |   user_id| integer  | not null, indexed, foreign key  |
-|   post_id|  integer |  not null, indexed, foreign key |
-|   comment_id|  integer |  not null, indexed, foreign key |
+|   entityType|  string |  not null |
+| entity_id| integer| not null, indexed, foreign key|
 |   created_at|datetime   |not null   |
 |   updated_at|datetime   |  not null |
 * index on `user_id`
-* index on `post_id`
-* index on `comment_id`
+* index on `entity_id`
+
 
 ## `friends`
 | column name  |data type |details|  
