@@ -67,14 +67,14 @@
     likes: {
       1: {
         id: 1,
-        authorId: 1,
-        type: "post",
+        userId: 1,
+        entityType: "post",
         entityId: 1
       },
       2: {
         id: 2,
-        authorId: 1,
-        type: "comment",
+        userId: 1,
+        entityType: "comment",
         entityId: 1
       }
     },
