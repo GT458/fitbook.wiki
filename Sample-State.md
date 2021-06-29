@@ -78,6 +78,31 @@
         entityId: 1
       }
     },
+    friends: {
+      1: {
+        id: 1,
+        userId1: 1,
+        userId2: 2,
+
+      },
+      2: {
+        id: 2,
+        userId1: 2,
+        userId2: 1,
+      }
+    },
+    friendRequests: {
+      1: {
+        id: 1,
+        userId1: 1,
+        userId2: 3,
+      },
+      2: {
+        id: 2,
+        userId1: 3,
+        userId2: 1,
+      }
+    },
   }
 }
  ```
