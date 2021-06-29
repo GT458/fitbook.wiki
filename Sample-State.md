@@ -37,7 +37,7 @@
            bio: "You got the touch... You got the power, YEAH!"
          },
          ...
-    }
+    },
     posts: {
       1: {
         id: 1,
@@ -102,7 +102,7 @@
         userId1: 3,
         userId2: 1,
       }
-    },
+    }
   }
 }
  ```
