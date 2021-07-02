@@ -20,7 +20,7 @@
 
 ## `posts`
 
-* GET /api/posts - returns all posts
+* GET /users/:user_id/posts - returns all posts for specified user
 * POST /api/posts - create post
 * PATCH /api/posts/:id - edit specified post
 * DELETE /api/posts/:id - remove specified post
