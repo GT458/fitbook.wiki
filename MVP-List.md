@@ -24,7 +24,10 @@ Fitbook is a clone of the popular social media website Facebook, but with an emp
 ## 6. Newsfeed (2 days)
 * Users can view a feed of posts from their friends on the main page
 
-## 7. Search (1 day)
+## 7. Production README (.5 days)
+
+# Bonus
+
+## 8. Search (1 day)
 * Users can search for other users
 
-## 8. Production README (.5 days)
