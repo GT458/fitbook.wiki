@@ -8,6 +8,8 @@
 |   lname|   string| not null, indexed  |
 |   password_digest| string   |  not null |
 |   session_token|   string| not null, unique, indexed  |
+|   profile_photo_url |string   |not null   |
+|   cover_photo_url |string   | not null  |
 |   birthday|   string| not null  |
 |   gender|   string|   |
 |   school|   string|   |
