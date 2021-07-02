@@ -20,9 +20,14 @@ Form
 ** If logged in
 
 * `/feed` - home feed page that shows posts from all users user is friends with, as well as comments
-  * `PostForm` - For creating a new post
+  * `PostForm` - For creating a new post (Will make this a modal)
   * `PostFeed` - feed of posts
     * `PostFeedItem`
       * `CommentIndex`
         * `CommentItem`
-        * `CommentForm`
+        * `CommentForm` - Modal
+
+* `/users/id` - profile page for specified `userId`
+  * `ProfileHeader`
+  * `ProfileInfo`
+   
