@@ -26,15 +26,20 @@
 
 ## `comments`
 
-
-
-`note: get for comments is not need because will be returned with get for posts`
-POST /api/comments - creates a comment
-PATCH /api/comments/:id - edits a comment
-DELETE /api/comments/:id - removes a comment
+`note: get for comments is not needed because will be returned with get for posts`
+* POST /api/comments - creates a comment
+* PATCH /api/comments/:id - edits a comment
+* DELETE /api/comments/:id - removes a comment
 
 ## `likes`
+`note: get for likes is not needed because will be returned with get for posts`
+* POST /api/likes - creates a like
+* DELETE /api/likes - deletes a like
 
 ## `friends`
-
+* POST /api/friends/ - add friend
+* DELETE /api/friends/:id - remove friend
+ 
 ## `friend_requests`
+* POST /api/friend_request/ - send friend request
+* DELETE /api/friend_request/:id - remove friend request
