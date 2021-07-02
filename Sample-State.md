@@ -13,6 +13,8 @@
            city: "Washington DC"
            work: "Software Engineer"
            bio: "i make things"
+           profile_photo_url: "photo_url.png"
+           cover_photo_url: "cover_photo_url.png"
          },
       2: {
            id: 2
@@ -24,6 +26,8 @@
            city: "Brookyln"
            work: "Avenger"
            bio: "I can do this all day"
+           profile_photo_url: "photo_url.png"
+           cover_photo_url: "cover_photo_url.png"
          },
       3: {
            id: 3
@@ -35,19 +39,25 @@
            city: "Iacon"
            work: "Commander of the Autobots"
            bio: "You got the touch... You got the power, YEAH!"
+           profile_photo_url: "photo_url.png"
+           cover_photo_url: "cover_photo_url.png"
          },
          ...
     },
     posts: {
       1: {
         id: 1,
+        wallId: 1
         body: "Where's my shield?",
         authorId: 2,
+        createdAt: `dataTimeFormatofSomeSort`
       },
       2: {
         id: 2,
+        wallId: 1
         body: "Just destroyed Megatron LOL",
-        authorId: 3
+        authorId: 3,
+        createdAt: `dataTimeFormatofSomeSort`
       }
     },
     comments: {
@@ -56,12 +66,14 @@
         body: "I hid it somewhere - TS",
         postId: 1,
         commentAuthorId: 7
+        createdAt: `dataTimeFormatofSomeSort`
       },
       2: {
         id: 2,
         body: "decepticons r trash",
         postId: 3,
         commentAuthorId: 5
+        createdAt: `dataTimeFormatofSomeSort`
       }
     },
     likes: {
@@ -103,6 +115,18 @@
         userId2: 1,
       }
     }
-  }
+  },
+    ui: {
+        loading: false,
+        modal: "signup" 
+    },
+    session: {
+        currentUserId: 11,
+    },
+    errors: {
+        login: ["Invalid login"],
+        postSubmit: ["Post cannot be blank"]
+        commentSubmit: ["Comments cannot be blank"]
+    }
 }
  ```
