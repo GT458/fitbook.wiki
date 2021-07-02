@@ -4,7 +4,8 @@
 |---|---|---|
 |  id |  integer |  not null, primary key |
 |  email |   string|  not null, indexed, unique |
-|   name|   string| not null  |
+|   fname|   string| not null, indexed  |
+|   lname|   string| not null, indexed  |
 |   password_digest| string   |  not null |
 |   session_token|   string| not null, unique, indexed  |
 |   birthday|   string| not null  |
@@ -17,7 +18,8 @@
 |   updated_at|datetime   |  not null |
 * index on `email, unique: true`
 * index on `session_token, unique: true`
-
+* index on `fname`
+* index on `lname`
 ## `posts`
 | column name  |data type |details|  
 |---|---|---|
