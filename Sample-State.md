@@ -6,7 +6,8 @@
       1: {
            id: 1
            email: "sohrobyrobrob@gmail.com"
-           name: "Sohrob Ibrahimi"
+           fname: "Sohrob"
+           lname: "Ibrahimi"
            birthday: "04-08-1999" //month-day-year
            gender: "m"
            school: "gmu"
@@ -19,7 +20,8 @@
       2: {
            id: 2
            email: "captaina123@hotmail.com"
-           name: "Steve Rogers"
+           fname: "Steve"
+           lname: "Rogers"
            birthday: "07-04-1918"
            gender: "m"
            school: "n/a"
@@ -32,7 +34,8 @@
       3: {
            id: 3
            email: "autobotleader@whitehouse.gov"
-           name: "Optimus Prime"
+           fname: "Optimus"
+           lname: "Prime"
            birthday: "01-01-0001"
            gender: "m"
            school: "Cybertron University"
@@ -106,13 +109,13 @@
     friendRequests: {
       1: {
         id: 1,
-        userId1: 1,
-        userId2: 3,
+        requesterId: 1,
+        requesteeId: 3,
       },
       2: {
         id: 2,
-        userId1: 3,
-        userId2: 1,
+        requesterId: 3,
+        requesteeId: 1,
       }
     }
   },
