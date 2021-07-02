@@ -3,7 +3,7 @@
 * Root
   * App
     * Navbar - Search if user logged in
-    * Main Component
+    * [Main Components]
     * Sidebar
 
 
@@ -25,7 +25,7 @@ Form
     * `PostFeedItem`
       * `CommentIndex`
         * `CommentItem`
-        * `CommentForm` - Modal
+        * `CommentForm`
 
 * `/users/id` - profile page for specified `userId`
   * `ProfileHeader`
